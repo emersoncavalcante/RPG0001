@@ -1,0 +1,21 @@
+# Unity
+/Library/
+/Temp/
+/Logs/
+/Build/
+/Builds/
+/obj/
+/Assets/AssetStoreTools*
+
+# Visual Studio
+*.sln
+*.csproj
+*.unityproj
+*.pidb
+*.suo
+*.user
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
